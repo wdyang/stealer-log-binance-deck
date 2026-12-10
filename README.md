@@ -7,6 +7,7 @@ Answer: low confidence. The log exposed the same kinds of things the attackers u
 **View it:** https://wdyang.github.io/stealer-log-binance-deck/
 
 - Keys: → next (shows the next card first), ← back, P pause or play, F full screen.
+- On a phone: the graph sits on top and the text in a sheet below. Swipe the text sideways to change step, and drag or tap the handle to read more. Scrolling the text pauses auto-play.
 - Privacy: the engineer is shown as K***. Colleague emails, internal hostnames, employers and passwords are not included.
 - Sources: Binance's public account; FBI statement, 31 Oct 2026; Alberto Casares, Constella Intelligence, ["A Potential Binance Employee's Mac Was Infected Seconds After a Fake Homebrew Ad"](https://constella.ai/blog/a-potential-binance-employees-mac-was-infected-seconds-after-a-fake-homebrew-ad/), 11 Nov 2026.
 
